@@ -24,6 +24,12 @@ Research Garden / Computational Geography
 
 ![Width profile, unfolded ribbon and cumulative integral](figures/honshu_width_profile.png)
 
+## Five-island comparison / 5島の比較
+
+本州・北海道・九州・四国・台湾を統一データ（Natural Earth 1:10m）・同じ幅測定アルゴリズムで比較した追加研究。合計2,891断面を算出し、相対距離・平均幅・中心線長による正規化、GIS地図、左右幅展開図、累積積分を公開。元の本州の国土地理院データによる分析結果は変更していない。
+
+- [比較研究・図・結果・再現手順](comparison/README.md)
+
 ## Related work and contribution
 
 本州の最大幅約300 kmは既知であり、中心線・法線による幅測定にも河川・砂州島研究の先例がある。本研究の貢献は、本州の全縦断を一貫した定義で測定した座標付き1,332断面と、その再現手順の公開である。同等の公開データは探索範囲で未確認であり、世界初を主張するものではない。

@@ -1,0 +1,5 @@
+raw/
+__pycache__/
+data/island_coasts.geojson
+data/island_widths.csv
+data/island_transects.geojson
