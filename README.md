@@ -56,3 +56,7 @@ Source: 国土地理院「[地球地図日本](https://www.gsi.go.jp/kankyochiri
 Original analysis code: [MIT](LICENSE)。地理データおよびこれに由来する成果物には元データの利用条件が適用される。
 
 Analysis date: 2026-12-24 (JST).
+
+## 長浜の三つの世界線　1975–2026
+
+敦賀湾と伊勢湾を船で結んだら、長浜で荷物は降りるか。[年次シミュレーションと史料](nagahama/README.md) · [紀行文「木曜の朝、長浜で三度道を聞く」](nagahama/walk.md)
