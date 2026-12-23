@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+calc.npz
+.DS_Store

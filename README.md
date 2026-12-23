@@ -1,2 +1,46 @@
-# honshu-width-gis
-Reproducible GIS study of Honshu's cross-sectional width from Shimonoseki to Aomori, with maps, data, and methodology.
+# Honshu Width GIS — 本州の太さを測る
+
+Research Garden / Computational Geography
+
+本州を下関から青森まで縦断する中心線をGISで算出し、約1 km間隔で海岸間の幅を測定した独立研究。地図、幅のプロファイル、左右の幅の展開図、累積積分を公開する。
+
+## Results
+
+| 指標 | 結果 |
+|---|---:|
+| 中心線長 | 1,330.8 km |
+| 測定断面 | 1,332 |
+| 最大断面幅（能登半島–遠州灘） | **303.5 km** |
+| 最小断面幅（下関側の端部） | **15.9 km** |
+| 両端20 kmを除く最小断面幅（山口） | **37.8 km** |
+| 舞鶴湾–大阪湾付近の断面 | 83.3 km |
+| 敦賀湾–伊勢湾付近の断面 | 92.5 km |
+| 距離加重平均幅 | 157.4 km |
+| 最大内接円の推定直径（佐久市付近） | 229.8 km |
+
+結果は、指定した中心線・法線・海岸データ・サンプリング条件の下での測定値。全方向の厳密な極値ではない。瀬戸内海を含む。
+
+![Honshu cross-section map](figures/honshu_width_map.png)
+
+![Width profile, unfolded ribbon and cumulative integral](figures/honshu_width_profile.png)
+
+## Explore and reproduce
+
+- [詳細解説・アルゴリズム・検証・限界（日本語）](docs/ANALYSIS.md)
+- [全1,332断面CSV](data/honshu_width.csv)
+- [中心線と全断面GeoJSON](data/honshu_transects.geojson)
+- [本州外周GeoJSON](data/honshu_coast.geojson)
+
+Debian / Ubuntu:
+
+```bash
+sudo apt install python3-gdal python3-numpy python3-scipy python3-pyproj python3-matplotlib fonts-noto-cjk
+/usr/bin/python3 src/analyze.py --sensitivity
+/usr/bin/python3 src/render.py
+```
+
+Source: 国土地理院「[地球地図日本](https://www.gsi.go.jp/kankyochiri/gm_jpn.html)」© 国土地理院を加工（[JapanPrefGeoJson](https://github.com/amay077/JapanPrefGeoJson) 経由）。本研究は国土地理院による公式な解析ではない。[データ出典と利用条件](DATA_SOURCES.md)を参照。
+
+Original analysis code: [MIT](LICENSE)。地理データおよびこれに由来する成果物には元データの利用条件が適用される。
+
+Analysis date: 2026-12-24 (JST).
