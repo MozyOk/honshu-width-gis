@@ -24,6 +24,12 @@ Research Garden / Computational Geography
 
 ![Width profile, unfolded ribbon and cumulative integral](figures/honshu_width_profile.png)
 
+## Related work and contribution
+
+本州の最大幅約300 kmは既知であり、中心線・法線による幅測定にも河川・砂州島研究の先例がある。本研究の貢献は、本州の全縦断を一貫した定義で測定した座標付き1,332断面と、その再現手順の公開である。同等の公開データは探索範囲で未確認であり、世界初を主張するものではない。
+
+- [先行研究との比較・独自性・文献（日本語 / English summary）](docs/RELATED_WORK.md)
+
 ## Explore and reproduce
 
 - [詳細解説・アルゴリズム・検証・限界（日本語）](docs/ANALYSIS.md)

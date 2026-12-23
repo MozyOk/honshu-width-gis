@@ -130,6 +130,8 @@ sudo apt install python3-gdal python3-numpy python3-scipy python3-pyproj python3
 - 中心線選択と端点の平滑化、法線の方向に依存。直線区間が曲がりでたがいに交差するため、累積積分は面積ではない。
 - 今後は高精細で時点を固定した海岸線を使用し、骨格線・海岸分類・別の幅定義を比較するとともに、標高、人口・道路密度、地質との関係を重ねて分析したい。
 
+関連研究との比較、既知の地理情報との整合性、本研究の独自性と文献探索の限界は [RELATED_WORK.md](RELATED_WORK.md) を参照。
+
 ## 7. 出典
 
 - [国土地理院：地球地図日本](https://www.gsi.go.jp/kankyochiri/gm_jpn.html)
