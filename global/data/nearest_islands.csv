@@ -1,0 +1,566 @@
+id,name,rank,neighbor_id,neighbor_name,distance
+ne50-1343-0,Greenland,1,ne50-104-0,Borneo,0.422142
+ne50-1343-0,Greenland,2,ne50-103-0,Sumatra,0.476773
+ne50-1343-0,Greenland,3,ne50-136-0,Ireland,0.510208
+ne50-1343-0,Greenland,4,ne50-97-0,South Island (NZ),0.564118
+ne50-1343-0,Greenland,5,ne50-115-0,Madagascar,0.568802
+ne50-100-0,New Guinea,1,ne50-133-0,Hispaniola,0.76255
+ne50-100-0,New Guinea,2,ne50-92-0,October Revolution Island,0.789046
+ne50-100-0,New Guinea,3,ne50-16-0,Panay,0.800077
+ne50-100-0,New Guinea,4,ne50-1214-0,Southampton Island,0.818289
+ne50-100-0,New Guinea,5,ne50-47-0,Zealand (Denmark),0.84596
+ne50-104-0,Borneo,1,ne50-1343-0,Greenland,0.422142
+ne50-104-0,Borneo,2,ne50-114-0,Sri Lanka,0.491527
+ne50-104-0,Borneo,3,ne50-20-0,Mindoro,0.528598
+ne50-104-0,Borneo,4,ne50-136-0,Ireland,0.528667
+ne50-104-0,Borneo,5,ne50-126-0,Nordaustlandet,0.533557
+ne50-115-0,Madagascar,1,ne50-20-0,Mindoro,0.317387
+ne50-115-0,Madagascar,2,ne50-112-0,Taiwan,0.354189
+ne50-115-0,Madagascar,3,ne50-67-0,Anticosti Island,0.358127
+ne50-115-0,Madagascar,4,ne50-27-0,Sumba,0.368778
+ne50-115-0,Madagascar,5,ne50-72-0,Jamaica,0.376586
+ne50-1197-0,Baffin Island,1,ne50-123-0,Alexander Island,0.826695
+ne50-1197-0,Baffin Island,2,ne50-18-0,Leyte,0.877652
+ne50-1197-0,Baffin Island,3,ne50-1220-0,Devon Island,0.892026
+ne50-1197-0,Baffin Island,4,ne50-74-0,Kodiak Island,0.924691
+ne50-1197-0,Baffin Island,5,ne50-111-0,Kyushu,0.931109
+ne50-103-0,Sumatra,1,ne50-120-0,NE50 land 120,0.425016
+ne50-103-0,Sumatra,2,ne50-88-0,Timor,0.43407
+ne50-103-0,Sumatra,3,ne50-1343-0,Greenland,0.476773
+ne50-103-0,Sumatra,4,ne50-115-0,Madagascar,0.495249
+ne50-103-0,Sumatra,5,ne50-27-0,Sumba,0.509551
+ne50-109-0,Honshu,1,ne50-43-0,Crete,0.689487
+ne50-109-0,Honshu,2,ne50-1220-0,Devon Island,0.717149
+ne50-109-0,Honshu,3,ne50-106-0,Yuzhny Island,0.757169
+ne50-109-0,Honshu,4,ne50-136-0,Ireland,0.758784
+ne50-109-0,Honshu,5,ne50-0-0,Vanua Levu,0.771116
+ne50-1227-0,Victoria Island,1,ne50-1213-0,Prince of Wales Island (Canada),0.475418
+ne50-1227-0,Victoria Island,2,ne50-136-0,Ireland,0.66921
+ne50-1227-0,Victoria Island,3,ne50-1217-0,Bathurst Island,0.68928
+ne50-1227-0,Victoria Island,4,ne50-131-0,Disko Island,0.708171
+ne50-1227-0,Victoria Island,5,ne50-1219-0,Axel Heiberg Island,0.730178
+ne50-135-0,Great Britain,1,ne50-123-0,Alexander Island,0.953932
+ne50-135-0,Great Britain,2,ne50-74-0,Kodiak Island,1.055775
+ne50-135-0,Great Britain,3,ne50-1281-0,Newfoundland,1.067609
+ne50-135-0,Great Britain,4,ne50-101-0,Sulawesi,1.123512
+ne50-135-0,Great Britain,5,ne50-96-0,North Island (NZ),1.191746
+ne50-1198-0,Ellesmere Island,1,ne50-1343-0,Greenland,0.829244
+ne50-1198-0,Ellesmere Island,2,ne50-127-0,Spitsbergen,0.836832
+ne50-1198-0,Ellesmere Island,3,ne50-33-0,Edgeøya,0.861727
+ne50-1198-0,Ellesmere Island,4,ne50-125-0,Cuba,0.870247
+ne50-1198-0,Ellesmere Island,5,ne50-1219-0,Axel Heiberg Island,0.883175
+ne50-101-0,Sulawesi,1,ne50-135-0,Great Britain,1.123512
+ne50-101-0,Sulawesi,2,ne50-99-0,Luzon,1.257547
+ne50-101-0,Sulawesi,3,ne50-98-0,Mindanao,1.326352
+ne50-101-0,Sulawesi,4,ne50-74-0,Kodiak Island,1.328601
+ne50-101-0,Sulawesi,5,ne50-96-0,North Island (NZ),1.341124
+ne50-97-0,South Island (NZ),1,ne50-21-0,Bougainville,0.411231
+ne50-97-0,South Island (NZ),2,ne50-103-0,Sumatra,0.516455
+ne50-97-0,South Island (NZ),3,ne50-88-0,Timor,0.560247
+ne50-97-0,South Island (NZ),4,ne50-1343-0,Greenland,0.564118
+ne50-97-0,South Island (NZ),5,ne50-31-0,Bangka,0.571512
+ne50-102-0,Java,1,ne50-88-0,Timor,0.512063
+ne50-102-0,Java,2,ne50-0-0,Vanua Levu,0.518761
+ne50-102-0,Java,3,ne50-8-0,Grande Terre (New Caledonia),0.590607
+ne50-102-0,Java,4,ne50-77-0,Prince of Wales Island (Alaska),0.61834
+ne50-102-0,Java,5,ne50-17-0,Negros,0.649616
+ne50-96-0,North Island (NZ),1,ne50-98-0,Mindanao,0.885628
+ne50-96-0,North Island (NZ),2,ne50-108-0,Hokkaido,0.999622
+ne50-96-0,North Island (NZ),3,ne50-1214-0,Southampton Island,1.107937
+ne50-96-0,North Island (NZ),4,ne50-30-0,Bali,1.151572
+ne50-96-0,North Island (NZ),5,ne50-45-0,Cyprus,1.159759
+ne50-1281-0,Newfoundland,1,ne50-10-0,Grande Terre (Kerguelen),0.702952
+ne50-1281-0,Newfoundland,2,ne50-1214-0,Southampton Island,1.014866
+ne50-1281-0,Newfoundland,3,ne50-138-0,Iceland,1.023752
+ne50-1281-0,Newfoundland,4,ne50-133-0,Hispaniola,1.042987
+ne50-1281-0,Newfoundland,5,ne50-100-0,New Guinea,1.048302
+ne50-125-0,Cuba,1,ne50-26-0,Flores,0.575155
+ne50-125-0,Cuba,2,ne50-88-0,Timor,0.702449
+ne50-125-0,Cuba,3,ne50-107-0,Sakhalin,0.724328
+ne50-125-0,Cuba,4,ne50-15-0,Palawan,0.728845
+ne50-125-0,Cuba,5,ne50-102-0,Java,0.758045
+ne50-99-0,Luzon,1,ne50-1220-0,Devon Island,0.971211
+ne50-99-0,Luzon,2,ne50-26-0,Flores,1.017095
+ne50-99-0,Luzon,3,ne50-98-0,Mindanao,1.08022
+ne50-99-0,Luzon,4,ne50-45-0,Cyprus,1.117265
+ne50-99-0,Luzon,5,ne50-93-0,Kotelny Island,1.122409
+ne50-138-0,Iceland,1,ne50-104-0,Borneo,0.629754
+ne50-138-0,Iceland,2,ne50-94-0,Bolshoy Lyakhovsky Island,0.689453
+ne50-138-0,Iceland,3,ne50-81-0,Chichagof Island,0.694104
+ne50-138-0,Iceland,4,ne50-457-0,Melville Island (Australia),0.714095
+ne50-138-0,Iceland,5,ne50-1225-0,Somerset Island,0.748223
+ne50-98-0,Mindanao,1,ne50-1214-0,Southampton Island,0.881047
+ne50-98-0,Mindanao,2,ne50-96-0,North Island (NZ),0.885628
+ne50-98-0,Mindanao,3,ne50-108-0,Hokkaido,0.985605
+ne50-98-0,Mindanao,4,ne50-138-0,Iceland,0.996556
+ne50-98-0,Mindanao,5,ne50-1225-0,Somerset Island,1.019935
+ne50-136-0,Ireland,1,ne50-1343-0,Greenland,0.510208
+ne50-136-0,Ireland,2,ne50-126-0,Nordaustlandet,0.521456
+ne50-136-0,Ireland,3,ne50-91-0,Bolshevik Island,0.525662
+ne50-136-0,Ireland,4,ne50-104-0,Borneo,0.528667
+ne50-136-0,Ireland,5,ne50-121-0,NE50 land 121,0.550945
+ne50-108-0,Hokkaido,1,ne50-1214-0,Southampton Island,0.663595
+ne50-108-0,Hokkaido,2,ne50-100-0,New Guinea,0.881006
+ne50-108-0,Hokkaido,3,ne50-30-0,Bali,0.955478
+ne50-108-0,Hokkaido,4,ne50-94-0,Bolshoy Lyakhovsky Island,0.958008
+ne50-108-0,Hokkaido,5,ne50-89-0,Tasmania,0.964228
+ne50-107-0,Sakhalin,1,ne50-125-0,Cuba,0.724328
+ne50-107-0,Sakhalin,2,ne50-0-0,Vanua Levu,0.757611
+ne50-107-0,Sakhalin,3,ne50-26-0,Flores,0.777881
+ne50-107-0,Sakhalin,4,ne50-43-0,Crete,0.781782
+ne50-107-0,Sakhalin,5,ne50-109-0,Honshu,0.784854
+ne50-133-0,Hispaniola,1,ne50-100-0,New Guinea,0.76255
+ne50-133-0,Hispaniola,2,ne50-92-0,October Revolution Island,0.868841
+ne50-133-0,Hispaniola,3,ne50-129-0,Corsica,0.913474
+ne50-133-0,Hispaniola,4,ne50-94-0,Bolshoy Lyakhovsky Island,0.913481
+ne50-133-0,Hispaniola,5,ne50-81-0,Chichagof Island,0.922983
+ne50-1228-0,Banks Island,1,ne50-1221-0,Amund Ringnes Island,0.484325
+ne50-1228-0,Banks Island,2,ne50-131-0,Disko Island,0.50906
+ne50-1228-0,Banks Island,3,ne50-73-0,Puerto Rico,0.53002
+ne50-1228-0,Banks Island,4,ne50-106-0,Yuzhny Island,0.530683
+ne50-1228-0,Banks Island,5,ne50-91-0,Bolshevik Island,0.550959
+ne50-114-0,Sri Lanka,1,ne50-20-0,Mindoro,0.438396
+ne50-114-0,Sri Lanka,2,ne50-104-0,Borneo,0.491527
+ne50-114-0,Sri Lanka,3,ne50-1225-0,Somerset Island,0.553753
+ne50-114-0,Sri Lanka,4,ne50-134-0,Marajó,0.553994
+ne50-114-0,Sri Lanka,5,ne50-23-0,Yos Sudarso Island,0.56472
+ne50-89-0,Tasmania,1,ne50-16-0,Panay,0.581887
+ne50-89-0,Tasmania,2,ne50-30-0,Bali,0.65198
+ne50-89-0,Tasmania,3,ne50-1225-0,Somerset Island,0.659645
+ne50-89-0,Tasmania,4,ne50-1226-0,King William Island,0.703008
+ne50-89-0,Tasmania,5,ne50-1214-0,Southampton Island,0.718813
+ne50-1220-0,Devon Island,1,ne50-109-0,Honshu,0.717149
+ne50-1220-0,Devon Island,2,ne50-106-0,Yuzhny Island,0.729571
+ne50-1220-0,Devon Island,3,ne50-105-0,Severny Island,0.820853
+ne50-1220-0,Devon Island,4,ne50-103-0,Sumatra,0.823736
+ne50-1220-0,Devon Island,5,ne50-95-0,New Siberia Island,0.829092
+ne50-124-0,Isla Grande de Tierra del Fuego,1,ne50-65-0,Wellington Island,0.822771
+ne50-124-0,Isla Grande de Tierra del Fuego,2,ne50-100-0,New Guinea,0.910227
+ne50-124-0,Isla Grande de Tierra del Fuego,3,ne50-92-0,October Revolution Island,0.933397
+ne50-124-0,Isla Grande de Tierra del Fuego,4,ne50-1214-0,Southampton Island,0.933643
+ne50-124-0,Isla Grande de Tierra del Fuego,5,ne50-108-0,Hokkaido,0.994623
+ne50-123-0,Alexander Island,1,ne50-1197-0,Baffin Island,0.826695
+ne50-123-0,Alexander Island,2,ne50-127-0,Spitsbergen,0.864473
+ne50-123-0,Alexander Island,3,ne50-87-0,New Britain,0.883909
+ne50-123-0,Alexander Island,4,ne50-1198-0,Ellesmere Island,0.898703
+ne50-123-0,Alexander Island,5,ne50-33-0,Edgeøya,0.902516
+ne50-105-0,Severny Island,1,ne50-120-0,NE50 land 120,0.474805
+ne50-105-0,Severny Island,2,ne50-8-0,Grande Terre (New Caledonia),0.487896
+ne50-105-0,Severny Island,3,ne50-88-0,Timor,0.502728
+ne50-105-0,Severny Island,4,ne50-27-0,Sumba,0.512349
+ne50-105-0,Severny Island,5,ne50-103-0,Sumatra,0.51628
+ne50-121-0,NE50 land 121,1,ne50-20-0,Mindoro,0.308917
+ne50-121-0,NE50 land 121,2,ne50-60-0,Wrangel Island,0.341195
+ne50-121-0,NE50 land 121,3,ne50-14-0,Guadalcanal,0.364585
+ne50-121-0,NE50 land 121,4,ne50-115-0,Madagascar,0.391162
+ne50-121-0,NE50 land 121,5,ne50-1209-0,Cornwallis Island,0.436708
+ne50-1214-0,Southampton Island,1,ne50-108-0,Hokkaido,0.663595
+ne50-1214-0,Southampton Island,2,ne50-89-0,Tasmania,0.718813
+ne50-1214-0,Southampton Island,3,ne50-30-0,Bali,0.778558
+ne50-1214-0,Southampton Island,4,ne50-1225-0,Somerset Island,0.79008
+ne50-1214-0,Southampton Island,5,ne50-16-0,Panay,0.791424
+ne50-1219-0,Axel Heiberg Island,1,ne50-136-0,Ireland,0.614116
+ne50-1219-0,Axel Heiberg Island,2,ne50-104-0,Borneo,0.649382
+ne50-1219-0,Axel Heiberg Island,3,ne50-1343-0,Greenland,0.65017
+ne50-1219-0,Axel Heiberg Island,4,ne50-1226-0,King William Island,0.686029
+ne50-1219-0,Axel Heiberg Island,5,ne50-1223-0,Prince Patrick Island,0.707448
+ne50-1224-0,Melville Island,1,ne50-1198-0,Ellesmere Island,0.910447
+ne50-1224-0,Melville Island,2,ne50-33-0,Edgeøya,1.005313
+ne50-1224-0,Melville Island,3,ne50-1197-0,Baffin Island,1.043364
+ne50-1224-0,Melville Island,4,ne50-123-0,Alexander Island,1.050148
+ne50-1224-0,Melville Island,5,ne50-93-0,Kotelny Island,1.06869
+ne50-127-0,Spitsbergen,1,ne50-77-0,Prince of Wales Island (Alaska),0.829682
+ne50-127-0,Spitsbergen,2,ne50-1198-0,Ellesmere Island,0.836832
+ne50-127-0,Spitsbergen,3,ne50-102-0,Java,0.855664
+ne50-127-0,Spitsbergen,4,ne50-123-0,Alexander Island,0.864473
+ne50-127-0,Spitsbergen,5,ne50-18-0,Leyte,0.867109
+ne50-134-0,Marajó,1,ne50-113-0,Hainan,0.343991
+ne50-134-0,Marajó,2,ne50-119-0,NE50 land 119,0.351943
+ne50-134-0,Marajó,3,ne50-1203-0,Coats Island,0.356618
+ne50-134-0,Marajó,4,ne50-23-0,Yos Sudarso Island,0.35745
+ne50-134-0,Marajó,5,ne50-25-0,Buru,0.360222
+ne50-111-0,Kyushu,1,ne50-1343-0,Greenland,0.583633
+ne50-111-0,Kyushu,2,ne50-31-0,Bangka,0.596051
+ne50-111-0,Kyushu,3,ne50-106-0,Yuzhny Island,0.611113
+ne50-111-0,Kyushu,4,ne50-104-0,Borneo,0.624057
+ne50-111-0,Kyushu,5,ne50-110-0,Shikoku,0.629212
+ne50-87-0,New Britain,1,ne50-17-0,Negros,0.546305
+ne50-87-0,New Britain,2,ne50-24-0,Seram,0.609073
+ne50-87-0,New Britain,3,ne50-43-0,Crete,0.625672
+ne50-87-0,New Britain,4,ne50-105-0,Severny Island,0.672221
+ne50-87-0,New Britain,5,ne50-63-0,Chiloé Island,0.68431
+ne50-112-0,Taiwan,1,ne50-115-0,Madagascar,0.354189
+ne50-112-0,Taiwan,2,ne50-23-0,Yos Sudarso Island,0.369299
+ne50-112-0,Taiwan,3,ne50-67-0,Anticosti Island,0.377264
+ne50-112-0,Taiwan,4,ne50-20-0,Mindoro,0.39557
+ne50-112-0,Taiwan,5,ne50-7-0,Viti Levu,0.406692
+ne50-113-0,Hainan,1,ne50-23-0,Yos Sudarso Island,0.209291
+ne50-113-0,Hainan,2,ne50-1203-0,Coats Island,0.29798
+ne50-113-0,Hainan,3,ne50-25-0,Buru,0.319813
+ne50-113-0,Hainan,4,ne50-1209-0,Cornwallis Island,0.322022
+ne50-113-0,Hainan,5,ne50-119-0,NE50 land 119,0.324435
+ne50-1213-0,Prince of Wales Island (Canada),1,ne50-1227-0,Victoria Island,0.475418
+ne50-1213-0,Prince of Wales Island (Canada),2,ne50-47-0,Zealand (Denmark),0.656553
+ne50-1213-0,Prince of Wales Island (Canada),3,ne50-65-0,Wellington Island,0.660069
+ne50-1213-0,Prince of Wales Island (Canada),4,ne50-136-0,Ireland,0.683783
+ne50-1213-0,Prince of Wales Island (Canada),5,ne50-1218-0,Ellef Ringnes Island,0.702596
+ne50-106-0,Yuzhny Island,1,ne50-1228-0,Banks Island,0.530683
+ne50-106-0,Yuzhny Island,2,ne50-121-0,NE50 land 121,0.567257
+ne50-106-0,Yuzhny Island,3,ne50-24-0,Seram,0.57519
+ne50-106-0,Yuzhny Island,4,ne50-20-0,Mindoro,0.580223
+ne50-106-0,Yuzhny Island,5,ne50-31-0,Bangka,0.582957
+ne50-132-0,Vancouver Island,1,ne50-0-0,Vanua Levu,0.539236
+ne50-132-0,Vancouver Island,2,ne50-115-0,Madagascar,0.58553
+ne50-132-0,Vancouver Island,3,ne50-57-0,Thurston Island,0.597195
+ne50-132-0,Vancouver Island,4,ne50-1218-0,Ellef Ringnes Island,0.59883
+ne50-132-0,Vancouver Island,5,ne50-103-0,Sumatra,0.653056
+ne50-88-0,Timor,1,ne50-120-0,NE50 land 120,0.389482
+ne50-88-0,Timor,2,ne50-103-0,Sumatra,0.43407
+ne50-88-0,Timor,3,ne50-27-0,Sumba,0.452054
+ne50-88-0,Timor,4,ne50-21-0,Bougainville,0.453857
+ne50-88-0,Timor,5,ne50-115-0,Madagascar,0.492234
+ne50-130-0,Sicily,1,ne50-19-0,Samar,0.468813
+ne50-130-0,Sicily,2,ne50-1226-0,King William Island,0.531226
+ne50-130-0,Sicily,3,ne50-112-0,Taiwan,0.54256
+ne50-130-0,Sicily,4,ne50-129-0,Corsica,0.555635
+ne50-130-0,Sicily,5,ne50-47-0,Zealand (Denmark),0.556486
+ne50-1225-0,Somerset Island,1,ne50-114-0,Sri Lanka,0.553753
+ne50-1225-0,Somerset Island,2,ne50-30-0,Bali,0.556558
+ne50-1225-0,Somerset Island,3,ne50-104-0,Borneo,0.558174
+ne50-1225-0,Somerset Island,4,ne50-19-0,Samar,0.573948
+ne50-1225-0,Somerset Island,5,ne50-457-0,Melville Island (Australia),0.593689
+ne50-128-0,Sardinia,1,ne50-131-0,Disko Island,0.467044
+ne50-128-0,Sardinia,2,ne50-119-0,NE50 land 119,0.474228
+ne50-128-0,Sardinia,3,ne50-90-0,Komsomolets Island,0.477938
+ne50-128-0,Sardinia,4,ne50-134-0,Marajó,0.4791
+ne50-128-0,Sardinia,5,ne50-73-0,Puerto Rico,0.48064
+ne50-93-0,Kotelny Island,1,ne50-138-0,Iceland,0.971685
+ne50-93-0,Kotelny Island,2,ne50-1225-0,Somerset Island,0.97718
+ne50-93-0,Kotelny Island,3,ne50-33-0,Edgeøya,0.989099
+ne50-93-0,Kotelny Island,4,ne50-65-0,Wellington Island,1.005243
+ne50-93-0,Kotelny Island,5,ne50-126-0,Nordaustlandet,1.02907
+ne50-110-0,Shikoku,1,ne50-111-0,Kyushu,0.629212
+ne50-110-0,Shikoku,2,ne50-0-0,Vanua Levu,0.700082
+ne50-110-0,Shikoku,3,ne50-18-0,Leyte,0.708547
+ne50-110-0,Shikoku,4,ne50-31-0,Bangka,0.737751
+ne50-110-0,Shikoku,5,ne50-21-0,Bougainville,0.758394
+ne50-9-0,Halmahera,1,ne50-124-0,Isla Grande de Tierra del Fuego,1.247184
+ne50-9-0,Halmahera,2,ne50-10-0,Grande Terre (Kerguelen),1.32848
+ne50-9-0,Halmahera,3,ne50-100-0,New Guinea,1.496818
+ne50-9-0,Halmahera,4,ne50-81-0,Chichagof Island,1.501201
+ne50-9-0,Halmahera,5,ne50-108-0,Hokkaido,1.531835
+ne50-24-0,Seram,1,ne50-105-0,Severny Island,0.519728
+ne50-24-0,Seram,2,ne50-106-0,Yuzhny Island,0.57519
+ne50-24-0,Seram,3,ne50-27-0,Sumba,0.592298
+ne50-24-0,Seram,4,ne50-0-0,Vanua Levu,0.598576
+ne50-24-0,Seram,5,ne50-8-0,Grande Terre (New Caledonia),0.599971
+ne50-8-0,Grande Terre (New Caledonia),1,ne50-14-0,Guadalcanal,0.463879
+ne50-8-0,Grande Terre (New Caledonia),2,ne50-105-0,Severny Island,0.487896
+ne50-8-0,Grande Terre (New Caledonia),3,ne50-27-0,Sumba,0.502712
+ne50-8-0,Grande Terre (New Caledonia),4,ne50-67-0,Anticosti Island,0.517887
+ne50-8-0,Grande Terre (New Caledonia),5,ne50-88-0,Timor,0.545397
+ne50-1217-0,Bathurst Island,1,ne50-1227-0,Victoria Island,0.68928
+ne50-1217-0,Bathurst Island,2,ne50-126-0,Nordaustlandet,0.744118
+ne50-1217-0,Bathurst Island,3,ne50-136-0,Ireland,0.769133
+ne50-1217-0,Bathurst Island,4,ne50-1218-0,Ellef Ringnes Island,0.787459
+ne50-1217-0,Bathurst Island,5,ne50-1213-0,Prince of Wales Island (Canada),0.803482
+ne50-1223-0,Prince Patrick Island,1,ne50-97-0,South Island (NZ),0.600991
+ne50-1223-0,Prince Patrick Island,2,ne50-57-0,Thurston Island,0.628895
+ne50-1223-0,Prince Patrick Island,3,ne50-77-0,Prince of Wales Island (Alaska),0.633478
+ne50-1223-0,Prince Patrick Island,4,ne50-83-0,Graham Island,0.633513
+ne50-1223-0,Prince Patrick Island,5,ne50-1343-0,Greenland,0.637098
+ne50-126-0,Nordaustlandet,1,ne50-136-0,Ireland,0.521456
+ne50-126-0,Nordaustlandet,2,ne50-104-0,Borneo,0.533557
+ne50-126-0,Nordaustlandet,3,ne50-20-0,Mindoro,0.580225
+ne50-126-0,Nordaustlandet,4,ne50-91-0,Bolshevik Island,0.58679
+ne50-126-0,Nordaustlandet,5,ne50-1343-0,Greenland,0.597908
+ne50-91-0,Bolshevik Island,1,ne50-50-0,NE50 land 50,0.467469
+ne50-91-0,Bolshevik Island,2,ne50-134-0,Marajó,0.467539
+ne50-91-0,Bolshevik Island,3,ne50-113-0,Hainan,0.476953
+ne50-91-0,Bolshevik Island,4,ne50-20-0,Mindoro,0.495253
+ne50-91-0,Bolshevik Island,5,ne50-1221-0,Amund Ringnes Island,0.517865
+ne50-26-0,Flores,1,ne50-125-0,Cuba,0.575155
+ne50-26-0,Flores,2,ne50-103-0,Sumatra,0.596888
+ne50-26-0,Flores,3,ne50-88-0,Timor,0.627134
+ne50-26-0,Flores,4,ne50-45-0,Cyprus,0.696074
+ne50-26-0,Flores,5,ne50-105-0,Severny Island,0.714237
+ne50-28-0,Sumbawa,1,ne50-51-0,NE50 land 51,0.679291
+ne50-28-0,Sumbawa,2,ne50-83-0,Graham Island,0.801749
+ne50-28-0,Sumbawa,3,ne50-31-0,Bangka,0.829923
+ne50-28-0,Sumbawa,4,ne50-63-0,Chiloé Island,0.891732
+ne50-28-0,Sumbawa,5,ne50-18-0,Leyte,0.897721
+ne50-1226-0,King William Island,1,ne50-16-0,Panay,0.451776
+ne50-1226-0,King William Island,2,ne50-802-0,Hawaii Island,0.452249
+ne50-1226-0,King William Island,3,ne50-129-0,Corsica,0.501194
+ne50-1226-0,King William Island,4,ne50-1216-0,Bylot Island,0.502013
+ne50-1226-0,King William Island,5,ne50-130-0,Sicily,0.531226
+ne50-17-0,Negros,1,ne50-63-0,Chiloé Island,0.424515
+ne50-17-0,Negros,2,ne50-73-0,Puerto Rico,0.545982
+ne50-17-0,Negros,3,ne50-87-0,New Britain,0.546305
+ne50-17-0,Negros,4,ne50-14-0,Guadalcanal,0.546693
+ne50-17-0,Negros,5,ne50-27-0,Sumba,0.585744
+ne50-19-0,Samar,1,ne50-72-0,Jamaica,0.452658
+ne50-19-0,Samar,2,ne50-60-0,Wrangel Island,0.452922
+ne50-19-0,Samar,3,ne50-130-0,Sicily,0.468813
+ne50-19-0,Samar,4,ne50-20-0,Mindoro,0.471583
+ne50-19-0,Samar,5,ne50-134-0,Marajó,0.491193
+ne50-31-0,Bangka,1,ne50-63-0,Chiloé Island,0.476131
+ne50-31-0,Bangka,2,ne50-97-0,South Island (NZ),0.571512
+ne50-31-0,Bangka,3,ne50-21-0,Bougainville,0.578382
+ne50-31-0,Bangka,4,ne50-106-0,Yuzhny Island,0.582957
+ne50-31-0,Bangka,5,ne50-111-0,Kyushu,0.596051
+ne50-57-0,Thurston Island,1,ne50-1218-0,Ellef Ringnes Island,0.565919
+ne50-57-0,Thurston Island,2,ne50-132-0,Vancouver Island,0.597195
+ne50-57-0,Thurston Island,3,ne50-77-0,Prince of Wales Island (Alaska),0.622147
+ne50-57-0,Thurston Island,4,ne50-115-0,Madagascar,0.624805
+ne50-57-0,Thurston Island,5,ne50-72-0,Jamaica,0.626342
+ne50-16-0,Panay,1,ne50-802-0,Hawaii Island,0.450871
+ne50-16-0,Panay,2,ne50-1226-0,King William Island,0.451776
+ne50-16-0,Panay,3,ne50-129-0,Corsica,0.46316
+ne50-16-0,Panay,4,ne50-1216-0,Bylot Island,0.464006
+ne50-16-0,Panay,5,ne50-19-0,Samar,0.555822
+ne50-15-0,Palawan,1,ne50-24-0,Seram,0.63144
+ne50-15-0,Palawan,2,ne50-102-0,Java,0.707647
+ne50-15-0,Palawan,3,ne50-125-0,Cuba,0.728845
+ne50-15-0,Palawan,4,ne50-105-0,Severny Island,0.748461
+ne50-15-0,Palawan,5,ne50-8-0,Grande Terre (New Caledonia),0.763431
+ne50-1218-0,Ellef Ringnes Island,1,ne50-47-0,Zealand (Denmark),0.497112
+ne50-1218-0,Ellef Ringnes Island,2,ne50-57-0,Thurston Island,0.565919
+ne50-1218-0,Ellef Ringnes Island,3,ne50-132-0,Vancouver Island,0.59883
+ne50-1218-0,Ellef Ringnes Island,4,ne50-136-0,Ireland,0.610978
+ne50-1218-0,Ellef Ringnes Island,5,ne50-43-0,Crete,0.630391
+ne50-92-0,October Revolution Island,1,ne50-16-0,Panay,0.673526
+ne50-92-0,October Revolution Island,2,ne50-47-0,Zealand (Denmark),0.729209
+ne50-92-0,October Revolution Island,3,ne50-802-0,Hawaii Island,0.756099
+ne50-92-0,October Revolution Island,4,ne50-100-0,New Guinea,0.789046
+ne50-92-0,October Revolution Island,5,ne50-129-0,Corsica,0.806217
+ne50-1216-0,Bylot Island,1,ne50-1203-0,Coats Island,0.344579
+ne50-1216-0,Bylot Island,2,ne50-802-0,Hawaii Island,0.373979
+ne50-1216-0,Bylot Island,3,ne50-1209-0,Cornwallis Island,0.426342
+ne50-1216-0,Bylot Island,4,ne50-134-0,Marajó,0.432261
+ne50-1216-0,Bylot Island,5,ne50-25-0,Buru,0.441428
+ne50-23-0,Yos Sudarso Island,1,ne50-113-0,Hainan,0.209291
+ne50-23-0,Yos Sudarso Island,2,ne50-25-0,Buru,0.276617
+ne50-23-0,Yos Sudarso Island,3,ne50-119-0,NE50 land 119,0.293989
+ne50-23-0,Yos Sudarso Island,4,ne50-1209-0,Cornwallis Island,0.294424
+ne50-23-0,Yos Sudarso Island,5,ne50-1203-0,Coats Island,0.331996
+ne50-72-0,Jamaica,1,ne50-67-0,Anticosti Island,0.295918
+ne50-72-0,Jamaica,2,ne50-115-0,Madagascar,0.376586
+ne50-72-0,Jamaica,3,ne50-112-0,Taiwan,0.445064
+ne50-72-0,Jamaica,4,ne50-1216-0,Bylot Island,0.450756
+ne50-72-0,Jamaica,5,ne50-19-0,Samar,0.452658
+ne50-7-0,Viti Levu,1,ne50-1209-0,Cornwallis Island,0.297603
+ne50-7-0,Viti Levu,2,ne50-1215-0,Prince Charles Island,0.323302
+ne50-7-0,Viti Levu,3,ne50-25-0,Buru,0.326068
+ne50-7-0,Viti Levu,4,ne50-60-0,Wrangel Island,0.383571
+ne50-7-0,Viti Levu,5,ne50-119-0,NE50 land 119,0.387494
+ne50-27-0,Sumba,1,ne50-14-0,Guadalcanal,0.255358
+ne50-27-0,Sumba,2,ne50-120-0,NE50 land 120,0.306368
+ne50-27-0,Sumba,3,ne50-73-0,Puerto Rico,0.345264
+ne50-27-0,Sumba,4,ne50-21-0,Bougainville,0.361714
+ne50-27-0,Sumba,5,ne50-115-0,Madagascar,0.368778
+ne50-802-0,Hawaii Island,1,ne50-1216-0,Bylot Island,0.373979
+ne50-802-0,Hawaii Island,2,ne50-16-0,Panay,0.450871
+ne50-802-0,Hawaii Island,3,ne50-1226-0,King William Island,0.452249
+ne50-802-0,Hawaii Island,4,ne50-7-0,Viti Levu,0.486616
+ne50-802-0,Hawaii Island,5,ne50-129-0,Corsica,0.522538
+ne50-68-0,Cape Breton Island,1,ne50-105-0,Severny Island,0.630196
+ne50-68-0,Cape Breton Island,2,ne50-24-0,Seram,0.633641
+ne50-68-0,Cape Breton Island,3,ne50-17-0,Negros,0.635352
+ne50-68-0,Cape Breton Island,4,ne50-57-0,Thurston Island,0.636682
+ne50-68-0,Cape Breton Island,5,ne50-43-0,Crete,0.639976
+ne50-20-0,Mindoro,1,ne50-121-0,NE50 land 121,0.308917
+ne50-20-0,Mindoro,2,ne50-115-0,Madagascar,0.317387
+ne50-20-0,Mindoro,3,ne50-60-0,Wrangel Island,0.348391
+ne50-20-0,Mindoro,4,ne50-112-0,Taiwan,0.39557
+ne50-20-0,Mindoro,5,ne50-113-0,Hainan,0.400128
+ne50-90-0,Komsomolets Island,1,ne50-134-0,Marajó,0.430735
+ne50-90-0,Komsomolets Island,2,ne50-113-0,Hainan,0.446391
+ne50-90-0,Komsomolets Island,3,ne50-1203-0,Coats Island,0.446645
+ne50-90-0,Komsomolets Island,4,ne50-1221-0,Amund Ringnes Island,0.454811
+ne50-90-0,Komsomolets Island,5,ne50-7-0,Viti Levu,0.460324
+ne50-1215-0,Prince Charles Island,1,ne50-25-0,Buru,0.252604
+ne50-1215-0,Prince Charles Island,2,ne50-1209-0,Cornwallis Island,0.262764
+ne50-1215-0,Prince Charles Island,3,ne50-119-0,NE50 land 119,0.293635
+ne50-1215-0,Prince Charles Island,4,ne50-7-0,Viti Levu,0.323302
+ne50-1215-0,Prince Charles Island,5,ne50-23-0,Yos Sudarso Island,0.356428
+ne50-45-0,Cyprus,1,ne50-114-0,Sri Lanka,0.658794
+ne50-45-0,Cyprus,2,ne50-30-0,Bali,0.676924
+ne50-45-0,Cyprus,3,ne50-26-0,Flores,0.696074
+ne50-45-0,Cyprus,4,ne50-103-0,Sumatra,0.7242
+ne50-45-0,Cyprus,5,ne50-104-0,Borneo,0.74246
+ne50-74-0,Kodiak Island,1,ne50-123-0,Alexander Island,0.921978
+ne50-74-0,Kodiak Island,2,ne50-1197-0,Baffin Island,0.924691
+ne50-74-0,Kodiak Island,3,ne50-1220-0,Devon Island,0.953255
+ne50-74-0,Kodiak Island,4,ne50-122-0,NE50 land 122,0.99043
+ne50-74-0,Kodiak Island,5,ne50-126-0,Nordaustlandet,1.037718
+ne50-73-0,Puerto Rico,1,ne50-27-0,Sumba,0.345264
+ne50-73-0,Puerto Rico,2,ne50-14-0,Guadalcanal,0.353792
+ne50-73-0,Puerto Rico,3,ne50-21-0,Bougainville,0.366137
+ne50-73-0,Puerto Rico,4,ne50-120-0,NE50 land 120,0.397809
+ne50-73-0,Puerto Rico,5,ne50-1221-0,Amund Ringnes Island,0.419833
+ne50-21-0,Bougainville,1,ne50-27-0,Sumba,0.361714
+ne50-21-0,Bougainville,2,ne50-73-0,Puerto Rico,0.366137
+ne50-21-0,Bougainville,3,ne50-120-0,NE50 land 120,0.380676
+ne50-21-0,Bougainville,4,ne50-97-0,South Island (NZ),0.411231
+ne50-21-0,Bougainville,5,ne50-63-0,Chiloé Island,0.422034
+ne50-129-0,Corsica,1,ne50-1216-0,Bylot Island,0.452267
+ne50-129-0,Corsica,2,ne50-16-0,Panay,0.46316
+ne50-129-0,Corsica,3,ne50-1226-0,King William Island,0.501194
+ne50-129-0,Corsica,4,ne50-112-0,Taiwan,0.505338
+ne50-129-0,Corsica,5,ne50-47-0,Zealand (Denmark),0.519832
+ne50-131-0,Disko Island,1,ne50-1221-0,Amund Ringnes Island,0.445222
+ne50-131-0,Disko Island,2,ne50-128-0,Sardinia,0.467044
+ne50-131-0,Disko Island,3,ne50-7-0,Viti Levu,0.469018
+ne50-131-0,Disko Island,4,ne50-1228-0,Banks Island,0.50906
+ne50-131-0,Disko Island,5,ne50-91-0,Bolshevik Island,0.52489
+ne50-63-0,Chiloé Island,1,ne50-21-0,Bougainville,0.422034
+ne50-63-0,Chiloé Island,2,ne50-17-0,Negros,0.424515
+ne50-63-0,Chiloé Island,3,ne50-73-0,Puerto Rico,0.460185
+ne50-63-0,Chiloé Island,4,ne50-31-0,Bangka,0.476131
+ne50-63-0,Chiloé Island,5,ne50-51-0,NE50 land 51,0.559101
+ne50-43-0,Crete,1,ne50-0-0,Vanua Levu,0.620799
+ne50-43-0,Crete,2,ne50-87-0,New Britain,0.625672
+ne50-43-0,Crete,3,ne50-1218-0,Ellef Ringnes Island,0.630391
+ne50-43-0,Crete,4,ne50-68-0,Cape Breton Island,0.639976
+ne50-43-0,Crete,5,ne50-132-0,Vancouver Island,0.653871
+ne50-25-0,Buru,1,ne50-1209-0,Cornwallis Island,0.16725
+ne50-25-0,Buru,2,ne50-119-0,NE50 land 119,0.19216
+ne50-25-0,Buru,3,ne50-1215-0,Prince Charles Island,0.252604
+ne50-25-0,Buru,4,ne50-23-0,Yos Sudarso Island,0.276617
+ne50-25-0,Buru,5,ne50-1203-0,Coats Island,0.305758
+ne50-67-0,Anticosti Island,1,ne50-72-0,Jamaica,0.295918
+ne50-67-0,Anticosti Island,2,ne50-115-0,Madagascar,0.358127
+ne50-67-0,Anticosti Island,3,ne50-112-0,Taiwan,0.377264
+ne50-67-0,Anticosti Island,4,ne50-113-0,Hainan,0.442541
+ne50-67-0,Anticosti Island,5,ne50-14-0,Guadalcanal,0.456584
+ne50-119-0,NE50 land 119,1,ne50-25-0,Buru,0.19216
+ne50-119-0,NE50 land 119,2,ne50-1209-0,Cornwallis Island,0.253205
+ne50-119-0,NE50 land 119,3,ne50-1215-0,Prince Charles Island,0.293635
+ne50-119-0,NE50 land 119,4,ne50-23-0,Yos Sudarso Island,0.293989
+ne50-119-0,NE50 land 119,5,ne50-60-0,Wrangel Island,0.300817
+ne50-77-0,Prince of Wales Island (Alaska),1,ne50-102-0,Java,0.61834
+ne50-77-0,Prince of Wales Island (Alaska),2,ne50-57-0,Thurston Island,0.622147
+ne50-77-0,Prince of Wales Island (Alaska),3,ne50-1223-0,Prince Patrick Island,0.633478
+ne50-77-0,Prince of Wales Island (Alaska),4,ne50-97-0,South Island (NZ),0.685409
+ne50-77-0,Prince of Wales Island (Alaska),5,ne50-103-0,Sumatra,0.69299
+ne50-47-0,Zealand (Denmark),1,ne50-1218-0,Ellef Ringnes Island,0.497112
+ne50-47-0,Zealand (Denmark),2,ne50-129-0,Corsica,0.519832
+ne50-47-0,Zealand (Denmark),3,ne50-130-0,Sicily,0.556486
+ne50-47-0,Zealand (Denmark),4,ne50-16-0,Panay,0.611653
+ne50-47-0,Zealand (Denmark),5,ne50-1226-0,King William Island,0.622174
+ne50-60-0,Wrangel Island,1,ne50-1209-0,Cornwallis Island,0.284719
+ne50-60-0,Wrangel Island,2,ne50-119-0,NE50 land 119,0.300817
+ne50-60-0,Wrangel Island,3,ne50-25-0,Buru,0.330504
+ne50-60-0,Wrangel Island,4,ne50-121-0,NE50 land 121,0.341195
+ne50-60-0,Wrangel Island,5,ne50-20-0,Mindoro,0.348391
+ne50-122-0,NE50 land 122,1,ne50-457-0,Melville Island (Australia),0.865547
+ne50-122-0,NE50 land 122,2,ne50-109-0,Honshu,0.946026
+ne50-122-0,NE50 land 122,3,ne50-1220-0,Devon Island,0.974567
+ne50-122-0,NE50 land 122,4,ne50-74-0,Kodiak Island,0.99043
+ne50-122-0,NE50 land 122,5,ne50-126-0,Nordaustlandet,1.001385
+ne50-33-0,Edgeøya,1,ne50-61-0,East Falkland,0.712608
+ne50-33-0,Edgeøya,2,ne50-1343-0,Greenland,0.732067
+ne50-33-0,Edgeøya,3,ne50-1225-0,Somerset Island,0.746837
+ne50-33-0,Edgeøya,4,ne50-83-0,Graham Island,0.770027
+ne50-33-0,Edgeøya,5,ne50-136-0,Ireland,0.772248
+ne50-22-0,New Ireland,1,ne50-125-0,Cuba,0.985348
+ne50-22-0,New Ireland,2,ne50-26-0,Flores,1.036871
+ne50-22-0,New Ireland,3,ne50-99-0,Luzon,1.166832
+ne50-22-0,New Ireland,4,ne50-15-0,Palawan,1.169982
+ne50-22-0,New Ireland,5,ne50-88-0,Timor,1.181953
+ne50-1209-0,Cornwallis Island,1,ne50-25-0,Buru,0.16725
+ne50-1209-0,Cornwallis Island,2,ne50-119-0,NE50 land 119,0.253205
+ne50-1209-0,Cornwallis Island,3,ne50-1215-0,Prince Charles Island,0.262764
+ne50-1209-0,Cornwallis Island,4,ne50-60-0,Wrangel Island,0.284719
+ne50-1209-0,Cornwallis Island,5,ne50-23-0,Yos Sudarso Island,0.294424
+ne50-18-0,Leyte,1,ne50-19-0,Samar,0.661951
+ne50-18-0,Leyte,2,ne50-1223-0,Prince Patrick Island,0.668903
+ne50-18-0,Leyte,3,ne50-102-0,Java,0.679509
+ne50-18-0,Leyte,4,ne50-0-0,Vanua Levu,0.704257
+ne50-18-0,Leyte,5,ne50-110-0,Shikoku,0.708547
+ne50-10-0,Grande Terre (Kerguelen),1,ne50-1281-0,Newfoundland,0.702952
+ne50-10-0,Grande Terre (Kerguelen),2,ne50-133-0,Hispaniola,0.957771
+ne50-10-0,Grande Terre (Kerguelen),3,ne50-92-0,October Revolution Island,0.963535
+ne50-10-0,Grande Terre (Kerguelen),4,ne50-1214-0,Southampton Island,0.993061
+ne50-10-0,Grande Terre (Kerguelen),5,ne50-100-0,New Guinea,1.021191
+ne50-65-0,Wellington Island,1,ne50-1213-0,Prince of Wales Island (Canada),0.660069
+ne50-65-0,Wellington Island,2,ne50-1227-0,Victoria Island,0.821648
+ne50-65-0,Wellington Island,3,ne50-124-0,Isla Grande de Tierra del Fuego,0.822771
+ne50-65-0,Wellington Island,4,ne50-16-0,Panay,0.82924
+ne50-65-0,Wellington Island,5,ne50-92-0,October Revolution Island,0.83229
+ne50-61-0,East Falkland,1,ne50-136-0,Ireland,0.681551
+ne50-61-0,East Falkland,2,ne50-33-0,Edgeøya,0.712608
+ne50-61-0,East Falkland,3,ne50-1218-0,Ellef Ringnes Island,0.732825
+ne50-61-0,East Falkland,4,ne50-95-0,New Siberia Island,0.735418
+ne50-61-0,East Falkland,5,ne50-106-0,Yuzhny Island,0.746549
+ne50-83-0,Graham Island,1,ne50-51-0,NE50 land 51,0.587191
+ne50-83-0,Graham Island,2,ne50-63-0,Chiloé Island,0.591316
+ne50-83-0,Graham Island,3,ne50-1223-0,Prince Patrick Island,0.633513
+ne50-83-0,Graham Island,4,ne50-97-0,South Island (NZ),0.681634
+ne50-83-0,Graham Island,5,ne50-31-0,Bangka,0.69735
+ne50-95-0,New Siberia Island,1,ne50-121-0,NE50 land 121,0.492641
+ne50-95-0,New Siberia Island,2,ne50-20-0,Mindoro,0.550786
+ne50-95-0,New Siberia Island,3,ne50-60-0,Wrangel Island,0.551706
+ne50-95-0,New Siberia Island,4,ne50-457-0,Melville Island (Australia),0.579603
+ne50-95-0,New Siberia Island,5,ne50-73-0,Puerto Rico,0.599715
+ne50-120-0,NE50 land 120,1,ne50-27-0,Sumba,0.306368
+ne50-120-0,NE50 land 120,2,ne50-21-0,Bougainville,0.380676
+ne50-120-0,NE50 land 120,3,ne50-88-0,Timor,0.389482
+ne50-120-0,NE50 land 120,4,ne50-73-0,Puerto Rico,0.397809
+ne50-120-0,NE50 land 120,5,ne50-14-0,Guadalcanal,0.421323
+ne50-0-0,Vanua Levu,1,ne50-115-0,Madagascar,0.471665
+ne50-0-0,Vanua Levu,2,ne50-88-0,Timor,0.50911
+ne50-0-0,Vanua Levu,3,ne50-102-0,Java,0.518761
+ne50-0-0,Vanua Levu,4,ne50-112-0,Taiwan,0.534496
+ne50-0-0,Vanua Levu,5,ne50-132-0,Vancouver Island,0.539236
+ne50-457-0,Melville Island (Australia),1,ne50-20-0,Mindoro,0.432252
+ne50-457-0,Melville Island (Australia),2,ne50-60-0,Wrangel Island,0.501273
+ne50-457-0,Melville Island (Australia),3,ne50-19-0,Samar,0.504575
+ne50-457-0,Melville Island (Australia),4,ne50-94-0,Bolshoy Lyakhovsky Island,0.510019
+ne50-457-0,Melville Island (Australia),5,ne50-121-0,NE50 land 121,0.569886
+ne50-85-0,Prince Edward Island,1,ne50-125-0,Cuba,0.844846
+ne50-85-0,Prince Edward Island,2,ne50-109-0,Honshu,0.865475
+ne50-85-0,Prince Edward Island,3,ne50-18-0,Leyte,0.866807
+ne50-85-0,Prince Edward Island,4,ne50-87-0,New Britain,0.924587
+ne50-85-0,Prince Edward Island,5,ne50-1220-0,Devon Island,0.929087
+ne50-1203-0,Coats Island,1,ne50-113-0,Hainan,0.29798
+ne50-1203-0,Coats Island,2,ne50-25-0,Buru,0.305758
+ne50-1203-0,Coats Island,3,ne50-119-0,NE50 land 119,0.311066
+ne50-1203-0,Coats Island,4,ne50-23-0,Yos Sudarso Island,0.331996
+ne50-1203-0,Coats Island,5,ne50-1209-0,Cornwallis Island,0.334412
+ne50-30-0,Bali,1,ne50-1225-0,Somerset Island,0.556558
+ne50-30-0,Bali,2,ne50-19-0,Samar,0.583334
+ne50-30-0,Bali,3,ne50-72-0,Jamaica,0.62189
+ne50-30-0,Bali,4,ne50-134-0,Marajó,0.628701
+ne50-30-0,Bali,5,ne50-16-0,Panay,0.629777
+ne50-81-0,Chichagof Island,1,ne50-138-0,Iceland,0.694104
+ne50-81-0,Chichagof Island,2,ne50-1226-0,King William Island,0.728752
+ne50-81-0,Chichagof Island,3,ne50-47-0,Zealand (Denmark),0.746102
+ne50-81-0,Chichagof Island,4,ne50-94-0,Bolshoy Lyakhovsky Island,0.767445
+ne50-81-0,Chichagof Island,5,ne50-104-0,Borneo,0.769999
+ne50-14-0,Guadalcanal,1,ne50-27-0,Sumba,0.255358
+ne50-14-0,Guadalcanal,2,ne50-119-0,NE50 land 119,0.341868
+ne50-14-0,Guadalcanal,3,ne50-73-0,Puerto Rico,0.353792
+ne50-14-0,Guadalcanal,4,ne50-121-0,NE50 land 121,0.364585
+ne50-14-0,Guadalcanal,5,ne50-25-0,Buru,0.394907
+ne50-51-0,NE50 land 51,1,ne50-63-0,Chiloé Island,0.559101
+ne50-51-0,NE50 land 51,2,ne50-83-0,Graham Island,0.587191
+ne50-51-0,NE50 land 51,3,ne50-21-0,Bougainville,0.624578
+ne50-51-0,NE50 land 51,4,ne50-97-0,South Island (NZ),0.627477
+ne50-51-0,NE50 land 51,5,ne50-31-0,Bangka,0.634757
+ne50-1221-0,Amund Ringnes Island,1,ne50-73-0,Puerto Rico,0.419833
+ne50-1221-0,Amund Ringnes Island,2,ne50-131-0,Disko Island,0.445222
+ne50-1221-0,Amund Ringnes Island,3,ne50-90-0,Komsomolets Island,0.454811
+ne50-1221-0,Amund Ringnes Island,4,ne50-1228-0,Banks Island,0.484325
+ne50-1221-0,Amund Ringnes Island,5,ne50-128-0,Sardinia,0.502837
+ne50-94-0,Bolshoy Lyakhovsky Island,1,ne50-457-0,Melville Island (Australia),0.510019
+ne50-94-0,Bolshoy Lyakhovsky Island,2,ne50-129-0,Corsica,0.52353
+ne50-94-0,Bolshoy Lyakhovsky Island,3,ne50-16-0,Panay,0.602241
+ne50-94-0,Bolshoy Lyakhovsky Island,4,ne50-1225-0,Somerset Island,0.656538
+ne50-94-0,Bolshoy Lyakhovsky Island,5,ne50-20-0,Mindoro,0.68307
+ne50-50-0,NE50 land 50,1,ne50-91-0,Bolshevik Island,0.467469
+ne50-50-0,NE50 land 50,2,ne50-104-0,Borneo,0.5623
+ne50-50-0,NE50 land 50,3,ne50-114-0,Sri Lanka,0.575623
+ne50-50-0,NE50 land 50,4,ne50-1343-0,Greenland,0.622936
+ne50-50-0,NE50 land 50,5,ne50-134-0,Marajó,0.625458

@@ -1,0 +1,5 @@
+raw/
+__pycache__/
+data/global_transects*.csv.gz
+data/global_profiles_*.csv
+data/global_distance_*.npz

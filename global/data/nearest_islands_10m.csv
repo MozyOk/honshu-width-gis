@@ -1,0 +1,186 @@
+id,name,rank,neighbor_id,neighbor_name,distance
+ne50-1343-0,Greenland,1,ne50-103-0,Sumatra,0.500814
+ne50-1343-0,Greenland,2,ne50-97-0,South Island (NZ),0.549035
+ne50-1343-0,Greenland,3,ne50-115-0,Madagascar,0.567154
+ne50-1343-0,Greenland,4,ne50-128-0,Sardinia,0.609964
+ne50-1343-0,Greenland,5,ne50-20-0,Mindoro,0.614241
+ne50-115-0,Madagascar,1,ne50-112-0,Taiwan,0.357733
+ne50-115-0,Madagascar,2,ne50-20-0,Mindoro,0.377012
+ne50-115-0,Madagascar,3,ne50-27-0,Sumba,0.441846
+ne50-115-0,Madagascar,4,ne50-103-0,Sumatra,0.472109
+ne50-115-0,Madagascar,5,ne50-131-0,Disko Island,0.560069
+ne50-103-0,Sumatra,1,ne50-115-0,Madagascar,0.472109
+ne50-103-0,Sumatra,2,ne50-1343-0,Greenland,0.500814
+ne50-103-0,Sumatra,3,ne50-27-0,Sumba,0.519406
+ne50-103-0,Sumatra,4,ne50-20-0,Mindoro,0.554422
+ne50-103-0,Sumatra,5,ne50-97-0,South Island (NZ),0.566939
+ne50-109-0,Honshu,1,ne50-457-0,Melville Island (Australia),0.733045
+ne50-109-0,Honshu,2,ne50-24-0,Seram,0.763369
+ne50-109-0,Honshu,3,ne50-19-0,Samar,0.780412
+ne50-109-0,Honshu,4,ne50-20-0,Mindoro,0.789535
+ne50-109-0,Honshu,5,ne50-125-0,Cuba,0.797928
+ne50-135-0,Great Britain,1,ne50-101-0,Sulawesi,1.102274
+ne50-135-0,Great Britain,2,ne50-96-0,North Island (NZ),1.13779
+ne50-135-0,Great Britain,3,ne50-98-0,Mindanao,1.187907
+ne50-135-0,Great Britain,4,ne50-457-0,Melville Island (Australia),1.254383
+ne50-135-0,Great Britain,5,ne50-19-0,Samar,1.27484
+ne50-101-0,Sulawesi,1,ne50-135-0,Great Britain,1.102274
+ne50-101-0,Sulawesi,2,ne50-96-0,North Island (NZ),1.212048
+ne50-101-0,Sulawesi,3,ne50-99-0,Luzon,1.267509
+ne50-101-0,Sulawesi,4,ne50-98-0,Mindanao,1.34581
+ne50-101-0,Sulawesi,5,ne50-125-0,Cuba,1.592836
+ne50-97-0,South Island (NZ),1,ne50-1343-0,Greenland,0.549035
+ne50-97-0,South Island (NZ),2,ne50-128-0,Sardinia,0.555248
+ne50-97-0,South Island (NZ),3,ne50-103-0,Sumatra,0.566939
+ne50-97-0,South Island (NZ),4,ne50-27-0,Sumba,0.633405
+ne50-97-0,South Island (NZ),5,ne50-102-0,Java,0.64319
+ne50-102-0,Java,1,ne50-97-0,South Island (NZ),0.64319
+ne50-102-0,Java,2,ne50-18-0,Leyte,0.712354
+ne50-102-0,Java,3,ne50-17-0,Negros,0.715272
+ne50-102-0,Java,4,ne50-19-0,Samar,0.727268
+ne50-102-0,Java,5,ne50-103-0,Sumatra,0.733102
+ne50-96-0,North Island (NZ),1,ne50-98-0,Mindanao,0.854664
+ne50-96-0,North Island (NZ),2,ne50-108-0,Hokkaido,1.078259
+ne50-96-0,North Island (NZ),3,ne50-135-0,Great Britain,1.13779
+ne50-96-0,North Island (NZ),4,ne50-99-0,Luzon,1.177743
+ne50-96-0,North Island (NZ),5,ne50-101-0,Sulawesi,1.212048
+ne50-125-0,Cuba,1,ne50-26-0,Flores,0.594038
+ne50-125-0,Cuba,2,ne50-15-0,Palawan,0.718673
+ne50-125-0,Cuba,3,ne50-102-0,Java,0.788293
+ne50-125-0,Cuba,4,ne50-24-0,Seram,0.797366
+ne50-125-0,Cuba,5,ne50-109-0,Honshu,0.797928
+ne50-99-0,Luzon,1,ne50-26-0,Flores,1.064533
+ne50-99-0,Luzon,2,ne50-98-0,Mindanao,1.116251
+ne50-99-0,Luzon,3,ne50-96-0,North Island (NZ),1.177743
+ne50-99-0,Luzon,4,ne50-114-0,Sri Lanka,1.192213
+ne50-99-0,Luzon,5,ne50-109-0,Honshu,1.231788
+ne50-138-0,Iceland,1,ne50-114-0,Sri Lanka,0.788307
+ne50-138-0,Iceland,2,ne50-457-0,Melville Island (Australia),0.815267
+ne50-138-0,Iceland,3,ne50-20-0,Mindoro,0.908264
+ne50-138-0,Iceland,4,ne50-19-0,Samar,0.925127
+ne50-138-0,Iceland,5,ne50-1343-0,Greenland,0.955547
+ne50-98-0,Mindanao,1,ne50-96-0,North Island (NZ),0.854664
+ne50-98-0,Mindanao,2,ne50-108-0,Hokkaido,0.95564
+ne50-98-0,Mindanao,3,ne50-138-0,Iceland,0.998623
+ne50-98-0,Mindanao,4,ne50-30-0,Bali,1.097431
+ne50-98-0,Mindanao,5,ne50-99-0,Luzon,1.116251
+ne50-108-0,Hokkaido,1,ne50-98-0,Mindanao,0.95564
+ne50-108-0,Hokkaido,2,ne50-89-0,Tasmania,0.990476
+ne50-108-0,Hokkaido,3,ne50-138-0,Iceland,1.015867
+ne50-108-0,Hokkaido,4,ne50-30-0,Bali,1.037666
+ne50-108-0,Hokkaido,5,ne50-19-0,Samar,1.074599
+ne50-114-0,Sri Lanka,1,ne50-20-0,Mindoro,0.531263
+ne50-114-0,Sri Lanka,2,ne50-457-0,Melville Island (Australia),0.622107
+ne50-114-0,Sri Lanka,3,ne50-1343-0,Greenland,0.698397
+ne50-114-0,Sri Lanka,4,ne50-19-0,Samar,0.712127
+ne50-114-0,Sri Lanka,5,ne50-115-0,Madagascar,0.734168
+ne50-89-0,Tasmania,1,ne50-16-0,Panay,0.637148
+ne50-89-0,Tasmania,2,ne50-30-0,Bali,0.807155
+ne50-89-0,Tasmania,3,ne50-19-0,Samar,0.835119
+ne50-89-0,Tasmania,4,ne50-130-0,Sicily,0.837693
+ne50-89-0,Tasmania,5,ne50-1343-0,Greenland,0.946646
+ne50-111-0,Kyushu,1,ne50-31-0,Bangka,0.718901
+ne50-111-0,Kyushu,2,ne50-114-0,Sri Lanka,0.777465
+ne50-111-0,Kyushu,3,ne50-20-0,Mindoro,0.810032
+ne50-111-0,Kyushu,4,ne50-110-0,Shikoku,0.813422
+ne50-111-0,Kyushu,5,ne50-457-0,Melville Island (Australia),0.823506
+ne50-112-0,Taiwan,1,ne50-115-0,Madagascar,0.357733
+ne50-112-0,Taiwan,2,ne50-20-0,Mindoro,0.447671
+ne50-112-0,Taiwan,3,ne50-25-0,Buru,0.523096
+ne50-112-0,Taiwan,4,ne50-27-0,Sumba,0.544643
+ne50-112-0,Taiwan,5,ne50-130-0,Sicily,0.548743
+ne50-130-0,Sicily,1,ne50-112-0,Taiwan,0.548743
+ne50-130-0,Sicily,2,ne50-19-0,Samar,0.551245
+ne50-130-0,Sicily,3,ne50-20-0,Mindoro,0.597122
+ne50-130-0,Sicily,4,ne50-115-0,Madagascar,0.656503
+ne50-130-0,Sicily,5,ne50-16-0,Panay,0.676989
+ne50-128-0,Sardinia,1,ne50-131-0,Disko Island,0.543191
+ne50-128-0,Sardinia,2,ne50-27-0,Sumba,0.554165
+ne50-128-0,Sardinia,3,ne50-97-0,South Island (NZ),0.555248
+ne50-128-0,Sardinia,4,ne50-115-0,Madagascar,0.571144
+ne50-128-0,Sardinia,5,ne50-1343-0,Greenland,0.609964
+ne50-110-0,Shikoku,1,ne50-102-0,Java,0.791648
+ne50-110-0,Shikoku,2,ne50-18-0,Leyte,0.801392
+ne50-110-0,Shikoku,3,ne50-111-0,Kyushu,0.813422
+ne50-110-0,Shikoku,4,ne50-97-0,South Island (NZ),0.8137
+ne50-110-0,Shikoku,5,ne50-128-0,Sardinia,0.862619
+ne50-9-0,Halmahera,1,ne50-109-0,Honshu,1.34111
+ne50-9-0,Halmahera,2,ne50-125-0,Cuba,1.351612
+ne50-9-0,Halmahera,3,ne50-138-0,Iceland,1.401364
+ne50-9-0,Halmahera,4,ne50-108-0,Hokkaido,1.404891
+ne50-9-0,Halmahera,5,ne50-16-0,Panay,1.431037
+ne50-24-0,Seram,1,ne50-97-0,South Island (NZ),0.702213
+ne50-24-0,Seram,2,ne50-31-0,Bangka,0.708029
+ne50-24-0,Seram,3,ne50-15-0,Palawan,0.711489
+ne50-24-0,Seram,4,ne50-27-0,Sumba,0.715986
+ne50-24-0,Seram,5,ne50-102-0,Java,0.759359
+ne50-26-0,Flores,1,ne50-125-0,Cuba,0.594038
+ne50-26-0,Flores,2,ne50-103-0,Sumatra,0.641369
+ne50-26-0,Flores,3,ne50-1343-0,Greenland,0.773489
+ne50-26-0,Flores,4,ne50-97-0,South Island (NZ),0.819554
+ne50-26-0,Flores,5,ne50-102-0,Java,0.819745
+ne50-28-0,Sumbawa,1,ne50-111-0,Kyushu,1.08422
+ne50-28-0,Sumbawa,2,ne50-18-0,Leyte,1.086704
+ne50-28-0,Sumbawa,3,ne50-31-0,Bangka,1.129524
+ne50-28-0,Sumbawa,4,ne50-125-0,Cuba,1.17258
+ne50-28-0,Sumbawa,5,ne50-26-0,Flores,1.173287
+ne50-17-0,Negros,1,ne50-27-0,Sumba,0.626022
+ne50-17-0,Negros,2,ne50-31-0,Bangka,0.664522
+ne50-17-0,Negros,3,ne50-131-0,Disko Island,0.695762
+ne50-17-0,Negros,4,ne50-128-0,Sardinia,0.701014
+ne50-17-0,Negros,5,ne50-102-0,Java,0.715272
+ne50-19-0,Samar,1,ne50-20-0,Mindoro,0.52267
+ne50-19-0,Samar,2,ne50-130-0,Sicily,0.551245
+ne50-19-0,Samar,3,ne50-30-0,Bali,0.570013
+ne50-19-0,Samar,4,ne50-457-0,Melville Island (Australia),0.620683
+ne50-19-0,Samar,5,ne50-112-0,Taiwan,0.621671
+ne50-31-0,Bangka,1,ne50-17-0,Negros,0.664522
+ne50-31-0,Bangka,2,ne50-24-0,Seram,0.708029
+ne50-31-0,Bangka,3,ne50-128-0,Sardinia,0.718129
+ne50-31-0,Bangka,4,ne50-111-0,Kyushu,0.718901
+ne50-31-0,Bangka,5,ne50-97-0,South Island (NZ),0.77393
+ne50-16-0,Panay,1,ne50-89-0,Tasmania,0.637148
+ne50-16-0,Panay,2,ne50-19-0,Samar,0.665222
+ne50-16-0,Panay,3,ne50-130-0,Sicily,0.676989
+ne50-16-0,Panay,4,ne50-20-0,Mindoro,0.741774
+ne50-16-0,Panay,5,ne50-30-0,Bali,0.793356
+ne50-15-0,Palawan,1,ne50-24-0,Seram,0.711489
+ne50-15-0,Palawan,2,ne50-125-0,Cuba,0.718673
+ne50-15-0,Palawan,3,ne50-102-0,Java,0.806593
+ne50-15-0,Palawan,4,ne50-26-0,Flores,0.850842
+ne50-15-0,Palawan,5,ne50-31-0,Bangka,0.90467
+ne50-27-0,Sumba,1,ne50-115-0,Madagascar,0.441846
+ne50-27-0,Sumba,2,ne50-103-0,Sumatra,0.519406
+ne50-27-0,Sumba,3,ne50-112-0,Taiwan,0.544643
+ne50-27-0,Sumba,4,ne50-128-0,Sardinia,0.554165
+ne50-27-0,Sumba,5,ne50-25-0,Buru,0.557066
+ne50-20-0,Mindoro,1,ne50-115-0,Madagascar,0.377012
+ne50-20-0,Mindoro,2,ne50-112-0,Taiwan,0.447671
+ne50-20-0,Mindoro,3,ne50-457-0,Melville Island (Australia),0.498081
+ne50-20-0,Mindoro,4,ne50-19-0,Samar,0.52267
+ne50-20-0,Mindoro,5,ne50-114-0,Sri Lanka,0.531263
+ne50-131-0,Disko Island,1,ne50-128-0,Sardinia,0.543191
+ne50-131-0,Disko Island,2,ne50-115-0,Madagascar,0.560069
+ne50-131-0,Disko Island,3,ne50-27-0,Sumba,0.603126
+ne50-131-0,Disko Island,4,ne50-25-0,Buru,0.61314
+ne50-131-0,Disko Island,5,ne50-112-0,Taiwan,0.647879
+ne50-25-0,Buru,1,ne50-112-0,Taiwan,0.523096
+ne50-25-0,Buru,2,ne50-27-0,Sumba,0.557066
+ne50-25-0,Buru,3,ne50-20-0,Mindoro,0.602732
+ne50-25-0,Buru,4,ne50-131-0,Disko Island,0.61314
+ne50-25-0,Buru,5,ne50-115-0,Madagascar,0.614102
+ne50-18-0,Leyte,1,ne50-19-0,Samar,0.69051
+ne50-18-0,Leyte,2,ne50-102-0,Java,0.712354
+ne50-18-0,Leyte,3,ne50-128-0,Sardinia,0.730795
+ne50-18-0,Leyte,4,ne50-130-0,Sicily,0.772192
+ne50-18-0,Leyte,5,ne50-31-0,Bangka,0.780409
+ne50-457-0,Melville Island (Australia),1,ne50-20-0,Mindoro,0.498081
+ne50-457-0,Melville Island (Australia),2,ne50-19-0,Samar,0.620683
+ne50-457-0,Melville Island (Australia),3,ne50-114-0,Sri Lanka,0.622107
+ne50-457-0,Melville Island (Australia),4,ne50-130-0,Sicily,0.70586
+ne50-457-0,Melville Island (Australia),5,ne50-115-0,Madagascar,0.72342
+ne50-30-0,Bali,1,ne50-19-0,Samar,0.570013
+ne50-30-0,Bali,2,ne50-20-0,Mindoro,0.589647
+ne50-30-0,Bali,3,ne50-103-0,Sumatra,0.612234
+ne50-30-0,Bali,4,ne50-1343-0,Greenland,0.682305
+ne50-30-0,Bali,5,ne50-130-0,Sicily,0.698789

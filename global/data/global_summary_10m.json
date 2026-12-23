@@ -1,0 +1,187 @@
+{
+  "input_count": 37,
+  "analyzed": 37,
+  "failed": [],
+  "total_transects": 14465,
+  "axis": "diameter",
+  "grid_resolution": 350,
+  "cluster": {
+    "selected_k": 4,
+    "method": "PAM BUILD+SWAP",
+    "silhouette": 0.07481447101280803,
+    "eigenvalues": [
+      7.493242258027962,
+      3.6518781753325147,
+      2.1732292003883003,
+      1.8636087528111989,
+      1.5570538584843439,
+      1.1234619672839632,
+      0.8012497826045931,
+      0.7531013756306351,
+      0.6895900140326992,
+      0.5916597070816869,
+      0.3983358542087357,
+      0.38412139267858797,
+      0.2882345111657924,
+      0.23025694308259617,
+      0.20071971762648422,
+      0.1650524051509295,
+      0.13967182748308782,
+      0.12859153586332397,
+      0.10101021248924966,
+      0.09590374956221505,
+      0.08576325846105909,
+      0.07299239183603758,
+      0.04171022399452307,
+      0.03216858216052899,
+      0.028169835256113263,
+      0.015835694598715304,
+      0.0066013145473861196,
+      0.0043040360060305205,
+      -2.2117582355263656e-17,
+      -0.006827579307851007,
+      -0.015398216667218566,
+      -0.03091477129772373,
+      -0.04422939110900182,
+      -0.053663821020904806,
+      -0.07811871004554588,
+      -0.14109622459613866,
+      -0.16803053183802516
+    ],
+    "positive_variation_2d": 0.48210712563412805,
+    "negative_eigen_mass": 0.02328447337761317,
+    "features": [
+      "log_relative_mean_width",
+      "width_cv",
+      "compactness",
+      "solidity",
+      "log_tortuosity",
+      "lateral_asymmetry"
+    ],
+    "profile_weight": 0.6,
+    "scalar_weight": 0.4
+  },
+  "cuts": [
+    {
+      "k": 3,
+      "silhouette": 0.06760332573138395,
+      "min_size": 5,
+      "hierarchical_silhouette": 0.3139917838396767,
+      "hierarchical_min_size": 1
+    },
+    {
+      "k": 4,
+      "silhouette": 0.07481447101280803,
+      "min_size": 5,
+      "hierarchical_silhouette": 0.23580682155748542,
+      "hierarchical_min_size": 1
+    },
+    {
+      "k": 5,
+      "silhouette": 0.08453131841436029,
+      "min_size": 1,
+      "hierarchical_silhouette": 0.21783326415547263,
+      "hierarchical_min_size": 1
+    },
+    {
+      "k": 6,
+      "silhouette": 0.09033407108859823,
+      "min_size": 1,
+      "hierarchical_silhouette": 0.16536660621668445,
+      "hierarchical_min_size": 1
+    },
+    {
+      "k": 7,
+      "silhouette": 0.07350077326244683,
+      "min_size": 1,
+      "hierarchical_silhouette": 0.16188666056186538,
+      "hierarchical_min_size": 1
+    },
+    {
+      "k": 8,
+      "silhouette": 0.07382028835579021,
+      "min_size": 1,
+      "hierarchical_silhouette": 0.1579944439207679,
+      "hierarchical_min_size": 1
+    }
+  ],
+  "groups": [
+    {
+      "cluster": 1,
+      "n": 6,
+      "medoid": "Cuba",
+      "median_relative_mean_width": 0.09149831299318842,
+      "median_cv": 0.45243755175496636,
+      "median_compactness": 0.10198422473976798,
+      "members": [
+        "Honshu",
+        "Cuba",
+        "Halmahera",
+        "Flores",
+        "Sumbawa",
+        "Palawan"
+      ]
+    },
+    {
+      "cluster": 2,
+      "n": 5,
+      "medoid": "North Island (NZ)",
+      "median_relative_mean_width": 0.117994735950321,
+      "median_cv": 0.7544483201468328,
+      "median_compactness": 0.07394165398487776,
+      "members": [
+        "Great Britain",
+        "Sulawesi",
+        "North Island (NZ)",
+        "Luzon",
+        "Mindanao"
+      ]
+    },
+    {
+      "cluster": 3,
+      "n": 15,
+      "medoid": "Samar",
+      "median_relative_mean_width": 0.23464600054645934,
+      "median_cv": 0.5029817964809986,
+      "median_compactness": 0.21444269254304651,
+      "members": [
+        "South Island (NZ)",
+        "Java",
+        "Iceland",
+        "Hokkaido",
+        "Tasmania",
+        "Kyushu",
+        "Sicily",
+        "Shikoku",
+        "Seram",
+        "Samar",
+        "Bangka",
+        "Panay",
+        "Leyte",
+        "Melville Island (Australia)",
+        "Bali"
+      ]
+    },
+    {
+      "cluster": 4,
+      "n": 11,
+      "medoid": "Madagascar",
+      "median_relative_mean_width": 0.2604204507877396,
+      "median_cv": 0.3928729637819694,
+      "median_compactness": 0.2855868857467208,
+      "members": [
+        "Greenland",
+        "Madagascar",
+        "Sumatra",
+        "Sri Lanka",
+        "Taiwan",
+        "Sardinia",
+        "Negros",
+        "Sumba",
+        "Mindoro",
+        "Disko Island",
+        "Buru"
+      ]
+    }
+  ]
+}
